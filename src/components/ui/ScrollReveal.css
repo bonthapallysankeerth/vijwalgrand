@@ -1,0 +1,21 @@
+.scroll-reveal {
+  opacity: 0;
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.scroll-reveal--up {
+  transform: translateY(40px);
+}
+
+.scroll-reveal--left {
+  transform: translateX(-40px);
+}
+
+.scroll-reveal--right {
+  transform: translateX(40px);
+}
+
+.scroll-reveal--visible {
+  opacity: 1;
+  transform: translate(0, 0);
+}

@@ -1,0 +1,70 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 2rem;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  border-radius: 50px;
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+.btn--outline {
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+}
+
+.btn--outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.btn--filled {
+  background: var(--maroon);
+  color: var(--cream);
+  border: 1px solid var(--maroon);
+}
+
+.btn--filled:hover {
+  background: var(--maroon-dark);
+  border-color: var(--maroon-dark);
+  transform: translateY(-2px);
+}
+
+.btn--gold {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+}
+
+.btn--gold:hover {
+  background: var(--gold);
+  color: var(--maroon-dark);
+}
+
+.btn--cream {
+  background: var(--cream);
+  color: var(--maroon);
+  border: 1px solid var(--cream);
+}
+
+.btn--cream:hover {
+  background: var(--white);
+  transform: translateY(-2px);
+}
+
+.btn--white-outline {
+  border: 1px solid var(--white);
+  color: var(--white);
+  background: transparent;
+}
+
+.btn--white-outline:hover {
+  background: var(--white);
+  color: var(--maroon);
+}
